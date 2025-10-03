@@ -194,7 +194,7 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     justifyContent: 'center',
     alignItems: 'center',
-    gap: 100,
+    gap: 50,
   },
   rootContainer:{
     flexDirection: 'column',
